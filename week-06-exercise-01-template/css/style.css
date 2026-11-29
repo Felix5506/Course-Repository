@@ -57,12 +57,12 @@ li {
 }
 
 a {
-  color: #0066CC;
+  color: #0f766e;
   text-decoration: underline;
 }
 
 a:hover {
-  color: #004499;
+  color: #115e59;
 }
 
 code {
@@ -72,11 +72,13 @@ code {
   border: 1px solid rgba(0, 0, 0, 0.25);
 }
 
+/* 1. Customized Vertical Sidebar Navigation */
 .nav-simple {
   position: fixed;
   left: 32px;
   top: 32px;
   width: 200px;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
 .nav-simple ul {
@@ -86,37 +88,43 @@ code {
 }
 
 .nav-simple li {
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .nav-simple a {
   display: block;
-  padding: 8px 16px;
-  color: #0066CC;
+  padding: 10px 16px;
+  color: #000e25;
   text-decoration: none;
-  background-color: #fafafa;
-  border: 1px solid rgba(0, 0, 0, 0.25);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  background-color: #f8fafc;
+  border: 1px solid #e5e5e5;
+  border-left: 4px solid #00746a;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
 }
 
 .nav-simple a:hover {
-  background-color: #0066CC;
+  background-color: #006d64;
   color: #ffffff;
+  transform: translateX(4px);
 }
 
-.nav-simple+main {
+.nav-simple + main {
   margin-left: 232px;
 }
 
+/* 2. Customized Horizontal Bar Navigation */
 .nav-horizontal {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
-  background-color: #333333;
+  background-color: #1e293b;
   padding: 0 32px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
   z-index: 1000;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
 .nav-horizontal ul {
@@ -124,7 +132,7 @@ code {
   margin: 0;
   padding: 0;
   display: flex;
-  gap: 32px;
+  gap: 36px;
 }
 
 .nav-horizontal li {
@@ -133,29 +141,73 @@ code {
 
 .nav-horizontal a {
   display: block;
-  padding: 16px 0;
+  padding: 18px 0;
   color: #ffffff;
   text-decoration: none;
-  transition: color 0.3s ease;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 3px solid transparent;
+  transition: color 0.25s ease, border-color 0.25s ease;
 }
 
 .nav-horizontal a:hover {
-  color: #0066CC;
+  color: #00b3ff;
+  border-bottom-color: #00b3ff;
 }
 
-.nav-horizontal+main {
-  margin-top: 80px;
+.nav-horizontal + main {
+  margin-top: 84px;
 }
 
-.nav-custom {}
+/* 3. Custom Centered Pill Navigation */
+.nav-custom {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  border: 1px solid #e4e4e4;
+  border-radius: 999px;
+  padding: 6px 12px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  z-index: 1000;
+  font-family: system-ui, -apple-system, sans-serif;
+}
 
-.nav-custom ul {}
+.nav-custom ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
 
-.nav-custom li {}
+.nav-custom li {
+  margin-bottom: 0;
+}
 
-.nav-custom a {}
+.nav-custom a {
+  display: block;
+  padding: 8px 20px;
+  color: #006aff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 999px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
 
-.nav-custom a:hover {}
+.nav-custom a:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.nav-custom + main {
+  margin-top: 84px;
+}
 
 @media (width >=480px) {}
 
